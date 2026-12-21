@@ -44,4 +44,12 @@ $('qstart').onclick=()=>{mode=$('qmode').value;let g=groups.value,pool=all.filte
 $('qform').onsubmit=e=>{e.preventDefault();if(done)return;let v=norm($('qinput').value);if(!v)return;const w=queue[pos];if(v===norm(w.he)){$('qinput').className='good';finish(true)}else{miss=true;$('qinput').className='bad';$('qfeedback').textContent='Пока неверно. Попробуйте ещё раз или покажите ответ.'}};
 $('qshow').onclick=()=>{if(mode==='ru'){miss=true;finish(false)}else{answer();$('qshow').hidden=true;$('qjudge').hidden=false}};$('qyes').onclick=()=>finish(true);$('qno').onclick=()=>finish(false);$('qnext').onclick=()=>{pos++;show()};$('qretry').onclick=()=>start(errors);
 })();
-</script></html>
+</script><section class="site-rights" aria-label="Авторские права и конфиденциальность" lang="ru" dir="ltr">
+  <p><strong>© 2026 Анна Воронцова · Иврит с Анной · עברית עם אנה</strong></p>
+  <p>Авторские учебные адаптации, упражнения и оформление предназначены для индивидуального обучения. Копирование, распространение и коммерческое использование этих авторских материалов без разрешения запрещены, кроме случаев, предусмотренных законом. Права на исходные произведения принадлежат их правообладателям либо определяются статусом общественного достояния.</p>
+  <p>Необязательная статистика посещений собирается Яндекс Метрикой только после вашего согласия. <a href="privacy.html">Подробнее о конфиденциальности</a>.</p>
+  <p><span id="analytics-status" aria-live="polite"></span> · <button type="button" id="analytics-settings">Настройки статистики</button></p>
+  <div id="analytics-choice" hidden><p>Разрешить сбор обезличенной в отчётах статистики посещений? Отказ не ограничивает доступ к урокам. Для несовершеннолетних решение принимает родитель или законный представитель.</p><button type="button" id="analytics-yes">Разрешить</button> <button type="button" id="analytics-no">Отказаться</button></div>
+</section>
+<script src="analytics.js" defer></script>
+</html>
